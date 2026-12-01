@@ -12,10 +12,10 @@ Entry for the [make.fun bounty "Last Words at 1 Percent"](https://make.fun/bount
 
 ## How it runs
 
-`main.js` (Node 22) writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set):
+`main.py` (Python 3.13) writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set):
 
 ```sh
-node main.js
+python3 main.py
 ```
 
 The line is 124 characters — inside the 1–200 character gate, one line, UTF-8.
